@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+faiss-cpu
+rank_bm25
+pypdf
+streamlit
+python-dotenv
+tiktoken
